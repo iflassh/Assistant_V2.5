@@ -1,0 +1,9 @@
+# Установка из корня: python -m pip install -r requirements.txt
+# pip пропускает строки с #. Диапазон >=1.0,<2 включает 1.0, но не 2.0.
+# python-dotenv читает пары ИМЯ=значение из локального .env; мы импортируем dotenv.
+python-dotenv>=1.0,<2
+# requests — HTTP-клиент ПоискКино. Разрешены версии от 2.31 до любой 2.x.
+requests>=2.31,<3
+# vk-api импортируется как vk_api; == фиксирует проверенную версию для шлюза VK.
+vk-api==11.10.1
+# sqlite3, logging, dataclasses и unittest входят в Python — отдельно их не ставим.
